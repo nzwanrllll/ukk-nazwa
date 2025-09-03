@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Website</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f2e6d9; 
+      height: 2000px; 
+    }
+    h1 {
+      margin: 0;
+      padding: 15px;
+      background: linear-gradient(to right, #5b3a29, #3e2a20); 
+      color: #f8f4f0;
+      font-size: 28px;
+      text-align: center;
+    }
+    h2 {
+      margin: 0;
+      padding: 10px;
+      text-align: center;
+      font-size: 24px;
+      color: #5b3a29; 
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between; 
+      align-items: center;
+      margin-bottom: 10px;
+      padding: 15px 20px;
+      position: sticky; 
+      top: 0;
+      background-color: #4a3225; 
+      box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    }
+    .navbar .name {
+      color: #f8f4f0;
+      font-weight: bold;
+      font-size: 18px;
+    }
+    .navbar .menu {
+      text-align: end;
+    }
+    .navbar a {
+      color: #f8f4f0;
+      text-decoration: none;
+      margin-left: 15px;
+      font-weight: bold;
+    }
+    .navbar a:hover {
+      color: #d1b085; 
+    }
+    .container {
+       display: flex;       
+       flex-wrap: wrap;      
+       gap: 16px;            
+       justify-content: center;
+       padding: 20px;
+    }
+    .card {
+      color: #f8f4f0;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+      width: 250px;
+      height: 150px;
+      text-align: center;
+      font-weight: bold;
+      font-size: 18px;
+    }
+    .card1 { background: #6b4f3f; } 
+    .card2 { background: #5b3a29; } 
+    .card3 { background: #8b6b4a; } 
+    .card4 { background: #a07855; } 
+    .card5 { background: #7b5e57; } 
+    .card6 { background: #9c7a64; }
+  </style>
+</head>
+<body>
+ <h1>Welcome My Website</h1>
+
+ <div class="navbar">
+    <div class="name">Nazwa</div>
+    <div class="menu">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </div>
+ </div>
+
+ <h2>Produk</h2>
+ <div class="container">
+  <div class="card card1">Card 1</div>
+  <div class="card card2">Card 2</div>
+  <div class="card card3">Card 3</div>
+  <div class="card card4">Card 4</div>
+  <div class="card card5">Card 5</div>
+  <div class="card card6">Card 6</div>
+ </div>
+
+</body>
+</html>
