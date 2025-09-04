@@ -98,35 +98,34 @@
 
     <!-- TUTUP NAV -->
 
+
+    <!-- SECTION GALERY -->
+    <?php
+       $galeri = [
+         'galeri/g.JPG',
+         'galeri/g1.JPG',
+         'galeri/g2.JPG',
+         'galeri/g4.JPG',
+         'galeri/g1.JPG',
+         'galeri/g2.JPG',
+         'galeri/g3.JPG',
+         'galeri/g4.JPG',
+         'galeri/g3.JPG'
+       ];
+       $i = 0;
+    ?>
+
     <div class="container gallery-container">
         <h2 class="gallery-title">Upacara Peringatan HUT RI Ke-80</h2>
         <div class="title-line"></div>
 
         <div class="row g-3">
+            <?php while ($i < count($galeri)) : ?>
             <div class="col-md-3 col-sm-6 gallery-item">
-                <img src="galeri/g1.JPG" alt="Foto 1">
+                <img src="<?=galeri[$i]?>" alt="Foto 1">
             </div>
-            <div class="col-md-3 col-sm-6 gallery-item">
-                <img src="galeri/g2.JPG" alt="Foto 2">
-            </div>
-            <div class="col-md-3 col-sm-6 gallery-item">
-                <img src="galeri/g3.JPG" alt="Foto 3">
-            </div>
-            <div class="col-md-3 col-sm-6 gallery-item">
-                <img src="galeri/g4.JPG" alt="Foto 4">
-            </div>
-            <div class="col-md-3 col-sm-6 gallery-item">
-                <img src="galeri/g1.JPG" alt="Foto 5">
-            </div>
-            <div class="col-md-3 col-sm-6 gallery-item">
-                <img src="galeri/g4.JPG" alt="Foto 6">
-            </div>
-            <div class="col-md-3 col-sm-6 gallery-item">
-                <img src="galeri/g4.JPG" alt="Foto 4">
-            </div>
-            <div class="col-md-3 col-sm-6 gallery-item">
-                <img src="galeri/g2.JPG" alt="Foto 2">
-            </div>
+           <?php $i++; ?>
+           <?php endwhile;?>
         </div>
     </div>
     <div class="container gallery-container">
@@ -191,6 +190,8 @@
             </div>
         </div>
     </div>
+
+    <!-- TUTUP SECTION GALERY -->
 
     <br><br>
 
